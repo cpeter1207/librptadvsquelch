@@ -1,9 +1,9 @@
 [package]
 name = "librptadvsquelch"
-version = "0.1.0-alpha.2"
+version = "0.1.0-alpha.3"
 edition = "2024"
 rust-version = "1.85"
-license = "GPL-2.0-only"
+license = "GPL-2.0-or-later"
 description = "Portable MICOR and VOX squelch ABI for rpt_advanced"
 repository = "https://github.com/cpeter1207/librptadvsquelch"
 publish = false
